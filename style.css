@@ -1,0 +1,165 @@
+   body {
+      background-color: #f8f9fa;
+    }
+    .profile-section {
+      background-color: #ffffff;
+      padding: 60px 40px;
+    }
+    .profile-title {
+      color: #2bb3c0; 
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .profile-text {
+      font-size: 18px;
+      line-height: 1.8;
+      color: #555;
+    }
+    .profile-img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    body {
+      background-color: #f2f2f2;
+    }
+
+    .section-produk {
+      padding: 60px 0;
+    }
+
+    .judul-produk {
+      color: #3fb6bd;
+      font-weight: 700;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+
+    .card-produk {
+      background-color: #56aeb5;
+      border: none;
+      border-radius: 5px;
+      padding: 30px 20px;
+      text-align: center;
+      color: white;
+      height: 100%;
+      transition: 0.3s;
+    }
+
+    .card-produk:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-produk img {
+      height: 150px;
+      object-fit: contain;
+      margin-bottom: 20px;
+    }
+
+    .card-produk p {
+      font-size: 15px;
+      font-weight: 500;
+    } 
+     body {
+      background-color: #efefef;
+    }
+
+    .section-blog {
+      padding: 70px 0;
+    }
+
+    .judul-blog {
+      color: #3fb6bd;
+      font-weight: 700;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+
+    .blog-img {
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    .blog-title {
+      color: #3fb6bd;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .blog-text {
+      font-size: 16px;
+      color: #444;
+    }
+
+    .blog-text li {
+      margin-bottom: 10px;
+    } 
+     body {
+      background-color: #efefef;
+    }
+
+    .section-pemesanan {
+      padding: 60px 0;
+    }
+
+    .judul-pemesanan {
+      color: #3fb6bd;
+      font-weight: 700;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+
+    .logo-marketplace img {
+      height: 45px;
+      object-fit: contain;
+      transition: 0.3s;
+    }
+
+    .logo-marketplace img:hover {
+      transform: scale(1.1);
+    }
+   body{
+        margin:0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .order-info{
+        background:#f5f5f5;
+        padding:40px 20px;
+        text-align:center;
+    }
+
+    .order-info h2{
+        color:#4aa8b3;
+        letter-spacing:1px;
+        margin-bottom:30px;
+    }
+
+    .marketplace{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        gap:60px;
+        flex-wrap:wrap;
+    }
+
+    .marketplace img{
+        height:40px;
+        object-fit:contain;
+    }
+
+    .footer-contact{
+        background:#57aeb6;
+        color:white;
+        padding:20px;
+        font-size:14px;
+    }
+
+    .footer-contact p{
+        margin:4px 0;
+    }
+   html{
+      scroll-behavior:smooth;
+      }
+      section{
+      padding-top:80px;
+      }
